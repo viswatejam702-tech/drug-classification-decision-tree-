@@ -236,6 +236,7 @@ Healthcare organizations can use predictive analytics to assist in drug recommen
 
 ## 👨‍💻 Author
 
+M.viswa Teja Reddy
 Developed as a professional Machine Learning and AI Engineering project demonstrating Decision Tree Classification, Explainable AI, Hyperparameter Optimization, and Production Deployment using Streamlit.
 
 If you find this project useful, consider giving it a ⭐ on GitHub.
